@@ -45,6 +45,7 @@
                         <button class="form-button" type="submit">Book</button>
                     </div>
                 </form>
+                <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
                 <p><i>*rates: 150&euro; per night<i></p>
             </div>
         </div>
